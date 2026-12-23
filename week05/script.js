@@ -34,3 +34,5 @@ console.log(getGrade(59) === "F");
 for (let i = 0; i < favoriteSubjects.length; i++) {
   console.log(`อันดับที่ ${i + 1}: ${favoriteSubjects[i]}`);
 }
+
+
